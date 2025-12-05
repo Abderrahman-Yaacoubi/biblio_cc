@@ -1,0 +1,14 @@
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\bin\Debug\net9.0\bibliotheque_numerique.exe
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\bin\Debug\net9.0\bibliotheque_numerique.deps.json
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\bin\Debug\net9.0\bibliotheque_numerique.runtimeconfig.json
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\bin\Debug\net9.0\bibliotheque_numerique.dll
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\bin\Debug\net9.0\bibliotheque_numerique.pdb
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\obj\Debug\net9.0\bibliotheque_numerique.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\obj\Debug\net9.0\bibliotheque_numerique.AssemblyInfoInputs.cache
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\obj\Debug\net9.0\bibliotheque_numerique.AssemblyInfo.cs
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\obj\Debug\net9.0\bibliotheque_numerique.csproj.CoreCompileInputs.cache
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\obj\Debug\net9.0\bibliotheque_numerique.dll
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\obj\Debug\net9.0\refint\bibliotheque_numerique.dll
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\obj\Debug\net9.0\bibliotheque_numerique.pdb
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\obj\Debug\net9.0\bibliotheque_numerique.genruntimeconfig.cache
+C:\Users\Abderrahman_PC\RiderProjects\bibliotheque_numerique\bibliotheque_numerique\obj\Debug\net9.0\ref\bibliotheque_numerique.dll
